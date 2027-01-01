@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "1.8.2",
-  "apkUrl": "https://github.com/ORSOMILabs/ares-releases/releases/download/v1.8.2/ares-v1.8.2.apk",
-  "releaseNotes": "Actualización a jornada laboral de 46 horas en Horarios (2027), Día Corto global, turno completo 9-7 con 3 horas de comida, configuración dinámica de ISR en SimInv y actualizaciones directas dentro de Ares.",
+  "versionCode": 25,
+  "versionName": "1.8.3",
+  "apkUrl": "https://github.com/ORSOMILabs/ares-releases/releases/download/v1.8.3/ares-v1.8.3.apk",
+  "releaseNotes": "Nuevo Ares Horarios Web para estaciones de sucursal con sincronización en vivo con Firebase, eliminación definitiva del módulo Vacantes para una app más ligera y actualización de documentos oficiales.",
   "mandatory": false
 }
