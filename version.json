@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "1.8.3",
-  "apkUrl": "https://github.com/ORSOMILabs/ares-releases/releases/download/v1.8.3/ares-v1.8.3.apk",
-  "releaseNotes": "Nuevo Ares Horarios Web para estaciones de sucursal con sincronización en vivo con Firebase, eliminación definitiva del módulo Vacantes para una app más ligera y actualización de documentos oficiales.",
+  "versionCode": 26,
+  "versionName": "1.8.4",
+  "apkUrl": "https://github.com/ORSOMILabs/ares-releases/releases/download/v1.8.4/ares-v1.8.4.apk",
+  "releaseNotes": "Horarios: exportación PDF vectorial y PNG en ultra alta definición (4x) con formato unificado App/Web, palomita verde en semanas vencidas del ciclo, captura guiada por pasos (wizard), encabezado limpio en editor, Ajustes e Historial compactos, y login limpio en Ares Horarios Web.",
   "mandatory": false
 }
